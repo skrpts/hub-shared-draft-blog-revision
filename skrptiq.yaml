@@ -1,0 +1,25 @@
+# --- Identity ---
+id: "e28e7bc1-6266-4244-bea5-a53ce7f9d7b1"
+name: "draft-blog-revision"
+display_name: "Blog Drafting"
+description: "Writes or revises a blog post based on a topic brief and optional reviewer feedback"
+version: "1.0.0"
+engine: ">=0.1.0"
+author:
+  name: "skrptiq"
+  url: "https://hub.skrptiq.ai"
+licence: "MIT"
+repository: "https://github.com/skrpts/hub-shared-draft-blog-revision"
+category: "shared"
+tags:
+  - "shared"
+  - "skill"
+contents:
+  skills: 1
+  prompts: 0
+  workflows: 0
+  services: 0
+  sources: 0
+  documents: 0
+  assets: 0
+  total: 1
