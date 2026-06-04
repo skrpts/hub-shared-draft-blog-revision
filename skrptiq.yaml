@@ -1,9 +1,9 @@
 # --- Identity ---
-id: "e28e7bc1-6266-4244-bea5-a53ce7f9d7b1"
+id: "65294086-c66d-4949-86b4-ed1c4ec5e219"
 name: "draft-blog-revision"
 display_name: "Blog Drafting"
 description: "Writes or revises a blog post based on a topic brief and optional reviewer feedback"
-version: "1.0.0"
+version: "1.0.1"
 engine: ">=0.1.0"
 author:
   name: "skrptiq"
